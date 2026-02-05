@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@00;200;200;200;500;600;700&display=swap');
+
+
+body{
+    background-color: black;
+    font-family: "Poppins", sans-serif;
+}
+
+.container{
+    border-radius: 20px;
+    background-color: rgb(207, 207, 207);
+    width: 32em;
+    height: 35em;
+    margin-left: 40em;
+    margin-top: 10em;
+    padding-top: 16px;
+}
+
+input, label{
+    margin-left: 12em;
+    margin-top: 18px;
+}
+
+.titulo, h1{
+    margin-left: 22px;
+}
